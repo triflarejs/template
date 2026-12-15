@@ -1,3 +1,4 @@
+# ---> Node
 # Logs
 logs
 *.log
@@ -83,9 +84,6 @@ out
 dist
 .output
 
-# NitroJS
-.nitro/
-
 # Gatsby files
 .cache/
 # Comment in the public line in if your project uses Gatsby and not Next.js
@@ -95,8 +93,9 @@ dist
 # vuepress build output
 .vuepress/dist
 
-# vuepress v2.x temp directory
+# vuepress v2.x temp and cache directory
 .temp
+.cache
 
 # Sveltekit cache directory
 .svelte-kit/
@@ -125,7 +124,7 @@ dist
 # TernJS port file
 .tern-port
 
-# Stores Visual Studio Code versions used for testing Visual Studio Code extensions
+# Stores VSCode versions used for testing VSCode extensions
 .vscode-test
 
 # pnpm
@@ -145,13 +144,6 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
 
-# Astro generated types
-.astro/
 
-# Turbo Repo (https://turborepo.dev/)
-.turbo
-
-# Nx (https://nx.dev/)
-.nx/cache
-.nx/workspace-data
-.nx/migrate-runs
+# Rstack CLI cache and hooks
+.rstack/
